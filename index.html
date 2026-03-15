@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorteador de Números</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎲 Sorteador de Números</h1>
+        </header>
+
+        <section class="explicacao">
+            <h2>Como funciona?</h2>
+            <p>Defina a quantidade de números que deseja sortear, o intervalo mínimo e máximo, e clique em "Sortear". 
+               Você também pode escolher se quer ou não números repetidos!</p>
+        </section>
+
+        <section class="sorteio-area">
+            <div class="input-group">
+                <label for="quantidade">Quantidade de números:</label>
+                <input type="number" id="quantidade" min="1" placeholder="Ex: 5">
+            </div>
+
+            <div class="input-group">
+                <label for="minimo">Valor mínimo:</label>
+                <input type="number" id="minimo" placeholder="Ex: 1">
+            </div>
+
+            <div class="input-group">
+                <label for="maximo">Valor máximo:</label>
+                <input type="number" id="maximo" placeholder="Ex: 60">
+            </div>
+
+            <div class="checkbox-group">
+                <label>
+                    <input type="checkbox" id="semRepeticao" checked>
+                    Não repetir números
+                </label>
+            </div>
+
+            <button id="btnSortear">Sortear</button>
+        </section>
+
+        <section class="resultado-area">
+            <div id="animacao" class="animacao"></div>
+            <div id="resultado" class="resultado"></div>
+            <div id="erro" class="erro"></div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
